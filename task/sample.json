@@ -1,0 +1,36 @@
+{
+  "orders": [
+    {
+      "id": "o-1",
+      "events": [
+        "packed",
+        "shipped"
+      ]
+    }
+  ],
+  "subscribers": [
+    "mail",
+    "warehouse"
+  ],
+  "acks": [
+    {
+      "subscriber": "mail",
+      "order": "o-1",
+      "sequence": 1
+    }
+  ],
+  "revision": {
+    "checkpoint": 10,
+    "policyWatermark": 12,
+    "producers": [
+      "p1",
+      "p2"
+    ],
+    "events": [
+      {
+        "order": "o-1",
+        "sequence": 12
+      }
+    ]
+  }
+}
